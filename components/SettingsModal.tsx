@@ -185,8 +185,8 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
                 <div className="flex justify-between items-center mb-2">
                    <label className="block text-sm font-medium text-slate-300">Đơn hàng hiện tại</label>
                    <button onClick={onRefreshPresets} disabled={isRefreshing} className="text-xs flex items-center gap-1 text-blue-400">
-                     <RefreshCw size={12} className={isRefreshing ? "animate-spin" : ""} />
-                     Sync
+                     <RefreshCw size={14} className={isRefreshing ? "animate-spin" : ""} />
+                     Đồng bộ dữ liệu
                    </button>
                 </div>
                 {presets.length === 0 ? (
